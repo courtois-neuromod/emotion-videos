@@ -2,3 +2,8 @@
 	path = .heudiconv
 	url = ./.heudiconv
 	datalad-id = ad8c6264-9814-43a6-aff9-63be8f1182c8
+[submodule "stimuli"]
+	path = stimuli
+	url = git@github.com:courtois-neuromod/emotions.stimuli.git
+	datalad-id = b48527a1-6b6b-47aa-b947-62a670e11bd5
+	datalad-url = git@github.com:courtois-neuromod/emotions.stimuli.git
